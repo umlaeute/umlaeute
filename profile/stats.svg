@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">uml&#228;ute&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 256, Total Commits  (last year) : 758, Total PRs: 597, Total Issues: 1425, Contributed to (last year): 56</desc>
+        <desc id="descId">Total Stars Earned: 256, Total Commits  (last year) : 714, Total PRs: 598, Total Issues: 1427, Contributed to (last year): 57</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 19.570572043361178;
+        stroke-dashoffset: 20.234804029112016;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >758</text>
+      >714</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >597</text>
+      >598</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >56</text>
+      >57</text>
     </g>
   </g>
     </svg>
